@@ -20,7 +20,7 @@ bash tools/generate-sandbox-certs.sh
 python3 tools/metadata_preflight.py --help
 ```
 
-Nyckelgeneratorn skapar lokala testnycklar och vägrar skriva över befintliga filer.
+Nyckelgeneratorn skapar en lokal P-256-nyckel för signering och en separat RSA-3072-nyckel för federationens RSA-OAEP och vägrar skriva över befintliga filer.
 Metadatakontrollen granskar struktur och profil; den verifierar inte XML-signaturen
 eller medlemskap i en federation. Använd ert SAML-bibliotek för tillitskontrollen.
 
