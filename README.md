@@ -1,3 +1,5 @@
+> **Flyttat.** Underlaget finns nu i [Jtensetti/tjipp/integrations](https://github.com/Jtensetti/tjipp/tree/main/integrations). Det här repot arkiveras.
+
 # Folk-idP
 
 Integrationsunderlag och testverktyg för tjänster som vill ansluta till Tjipp.
